@@ -1,0 +1,46 @@
+:root{
+  --bg:#f7fbff;
+  --accent:#3b82f6;
+  --accent-2:#2563eb;
+  --success:#16a34a;
+  --text:#0f172a;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:linear-gradient(180deg,var(--bg),#fff);
+  color:var(--text);
+  display:flex;align-items:center;justify-content:center;padding:24px;
+}
+.container{width:680px;max-width:100%;position:relative}
+h1{text-align:center}
+
+.numbers{display:flex;gap:8px;justify-content:center;margin:20px 0;padding:12px}
+.number{width:76px;height:110px;background:#fff;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:800;border:3px solid transparent;font-size:32px;transition:all 0.2s ease}
+.number.highlight{border-color:var(--accent);box-shadow:0 10px 30px rgba(59,130,246,0.18);transform:translateY(-8px)}
+.number.highlight.add{background:#dcfce7;border-color:#22c55e}
+.number.highlight.subtract{background:#fee2e2;border-color:#ef4444}
+.problem{font-size:42px;text-align:center;padding:16px;font-weight:800;color:#1e293b}
+.step-counter{text-align:center;font-size:18px;color:#64748b;margin:8px 0}
+.step-counter span{font-weight:700;color:var(--accent);font-size:22px}
+.message{height:40px;text-align:center;color:var(--success);font-weight:700}
+.hidden{display:none}
+
+button{display:block;margin:12px auto;padding:8px 16px;border-radius:8px;border:0;background:var(--accent);color:#fff;font-weight:700}
+
+/* controls */
+.controls{display:flex;justify-content:flex-end}
+.controls button{background:transparent;border:2px solid var(--accent);color:var(--accent);padding:6px 10px;border-radius:8px;font-weight:700}
+.controls button[aria-pressed="false"]{background:#f1f5f9;color:var(--text)}
+
+/* Confetti/Firework Animation */
+@keyframes confetti-fall{
+  0%{transform:translateY(0) rotate(0deg);opacity:1}
+  100%{transform:translateY(300px) rotate(720deg);opacity:0}
+}
+.confetti{position:absolute;width:10px;height:10px;pointer-events:none;z-index:999}
+
+@media (max-width:420px){.number{width:56px;height:80px;font-size:20px}}

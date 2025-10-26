@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>เกมบวก-ลบ สำหรับเด็ก</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>เกมบวก-ลบง่าย ๆ</h1>
+
+    <!-- ปุ่มควบคุม (เสียง) -->
+    <div class="controls">
+      <button id="SoundToggle" aria-pressed="true">เสียง: เปิด 🔊</button>
+    </div>
+
+    <div id="Problem" class="problem">กำลังสร้างโจทย์...</div>
+
+    <div id="StepCounter" class="step-counter">จำนวนช่องที่เดิน: <span id="StepCount">0</span></div>
+
+    <div id="NumbersContainer" class="numbers" tabindex="0" aria-label="ตัวเลข 1 ถึง 10"></div>
+
+    <div id="Message" class="message" aria-live="polite"></div>
+
+    <button id="NextButton" class="hidden">ข้อต่อไป</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
